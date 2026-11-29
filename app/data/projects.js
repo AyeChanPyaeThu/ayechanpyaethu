@@ -16,11 +16,11 @@ export const projects = [
     note: "WiFi Intrusion Detection System",
     description:
       "A WiFi Intrusion Detection System (WIDS) that monitors wireless networks for unauthorized access and potential security threats. It detects rogue access points, suspicious devices, and unusual network activity, providing alerts and logs for network administrators to take action.",
-    img: "/projects/wids1.jpg",
+    img: "/projects/wids.jpg",
     images: [
       "/projects/wids1.jpg",
-      "/projects/wids1.jpg",
-      "/projects/wids1.jpg",
+      "/projects/wids2.jpg",
+      "/projects/wids3.jpg",
     ],
     githubUrl: "https://github.com/AyeChanPyaeThu/WIDS.git",
     liveUrl: "",

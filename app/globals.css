@@ -102,7 +102,7 @@
 html,
 body,
 * {
-  scrollbar-width: none;
+  data-scrollbar-width: none;
 }
 
 /* Chrome, Safari, Edge */

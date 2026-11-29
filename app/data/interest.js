@@ -37,7 +37,8 @@ export const interests = [
   {
     id: 6,
     name: "Movies",
-    description: "Animation",
+    description:
+      "I enjoy watching movies in my spare time, especially inspirational and motivational films like 'Legally Blonde' and '3 Idiots'. Regaradless of a film's origin or genre, I love stories which give me a meaningful message or lesson at the end. Animated movies from Disney are also among my all-time favorites. In the current, I'm really into the series 'The Mentalist', which inspires me by highlighting the power of critical thinking and psychological analysis in solving crimes.",
     img: "/pf9.jfif",
   },
 ];
